@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-30T02:41:55.418699</dc:date>
+    <dc:date>2026-11-30T02:43:42.244646</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -6690,7 +6690,7 @@ L 29.486013 245.525375
 L 29.512895 246.525375 
 L 29.544824 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
     <path d="M 30.027273 247.725375 
 L 31.027273 247.756811 
 L 32.027273 247.793752 
@@ -7267,7 +7267,7 @@ L 29.486013 245.525375
 L 29.512895 246.525375 
 L 29.544824 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf"/>
    </g>
    <g id="patch_4">
     <path d="M 125.140909 247.725375 
@@ -7516,7 +7516,7 @@ L 125.899321 245.216778
 L 125.950391 246.216778 
 L 125.99463 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
     <path d="M 125.140909 247.725375 
 L 126.140909 247.756811 
 L 127.140909 247.793752 
@@ -7763,7 +7763,7 @@ L 125.899321 245.216778
 L 125.950391 246.216778 
 L 125.99463 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf"/>
    </g>
    <g id="patch_5">
     <path d="M 220.254545 247.725375 
@@ -8010,7 +8010,7 @@ L 220.91317 244.981303
 L 220.963652 245.981303 
 L 221.012958 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
     <path d="M 220.254545 247.725375 
 L 221.254545 247.756811 
 L 222.254545 247.793752 
@@ -8255,7 +8255,7 @@ L 220.91317 244.981303
 L 220.963652 245.981303 
 L 221.012958 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf"/>
    </g>
    <g id="patch_6">
     <path d="M 315.368182 247.725375 
@@ -8416,7 +8416,7 @@ L 315.368182 246.166704
 L 316.13271 246.4318 
 L 316.183095 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
     <path d="M 315.368182 247.725375 
 L 316.368182 247.756811 
 L 317.368182 247.793752 
@@ -8575,7 +8575,7 @@ L 315.368182 246.166704
 L 316.13271 246.4318 
 L 316.183095 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf"/>
    </g>
    <g id="patch_7">
     <path d="M 410.481818 247.725375 
@@ -8734,7 +8734,7 @@ L 411.572727 247.910743
 L 410.481818 247.969121 
 L 411.216722 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf; stroke: #ffffff; stroke-width: 4; stroke-linejoin: miter"/>
     <path d="M 410.481818 247.725375 
 L 411.481818 247.756811 
 L 412.481818 247.793752 
@@ -8891,7 +8891,7 @@ L 411.572727 247.910743
 L 410.481818 247.969121 
 L 411.216722 247.725375 
 z
-" clip-path="url(#p03563941f5)" style="fill: #00bfbf"/>
+" clip-path="url(#pd76ce03753)" style="fill: #00bfbf"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -13583,7 +13583,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p03563941f5">
+  <clipPath id="pd76ce03753">
    <rect x="7.2" y="25.965375" width="502.2" height="221.76"/>
   </clipPath>
  </defs>
