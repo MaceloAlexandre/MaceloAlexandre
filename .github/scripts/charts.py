@@ -30,7 +30,7 @@ with plt.xkcd():
     f, a = plt.subplots(figsize=(9, 5))
     a.plot(x, y, color=COR, lw=2.5, label=U)
     a.legend(loc="upper left")
-    a.set_title("Commit History"); a.set_xlabel("Data"); a.set_ylabel("Contribuições (acumulado)")
+    a.set_title("Historico de contribuicoes"); a.set_xlabel("Data"); a.set_ylabel("Commits + PRs + issues + reviews (acumulado)")
     a.spines[["top", "right"]].set_visible(False)
     f.autofmt_xdate(); f.savefig("assets/commits.svg", bbox_inches="tight"); plt.close(f)
 
