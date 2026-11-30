@@ -1,4 +1,4 @@
-import os, json, urllib.request, datetime as dt
+import os, json, urllib.request, urllib.parse, datetime as dt
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -19,6 +19,12 @@ y, s = [], 0
 for d in dias:
     s += d["contributionCount"]; y.append(s)
 
+desde = (dt.date.today() - dt.timedelta(days=365)).isoformat()
+def busca(tipo, q):
+    url = f"https://api.github.com/search/{tipo}?per_page=1&q=" + urllib.parse.quote(q)
+    r = urllib.request.Request(url, headers={"Authorization": "bearer " + T})
+    return json.load(urllib.request.urlopen(r))["total_count"]
+
 os.makedirs("assets", exist_ok=True)
 with plt.xkcd():
     f, a = plt.subplots(figsize=(9, 5))
@@ -29,8 +35,10 @@ with plt.xkcd():
     f.autofmt_xdate(); f.savefig("assets/commits.svg", bbox_inches="tight"); plt.close(f)
 
     k = ["Commits", "Pull Requests", "Issues", "Reviews", "Repos criados"]
-    v = [c["totalCommitContributions"], c["totalPullRequestContributions"],
-         c["totalIssueContributions"], c["totalPullRequestReviewContributions"],
+    v = [busca("commits", f"author:{U} committer-date:>={desde}"),
+         busca("issues", f"author:{U} is:pr created:>={desde}"),
+         busca("issues", f"author:{U} is:issue created:>={desde}"),
+         busca("issues", f"reviewed-by:{U} is:pr created:>={desde}"),
          c["totalRepositoryContributions"]]
     f, a = plt.subplots(figsize=(9, 4))
     a.bar_label(a.bar(k, v, color=COR))
