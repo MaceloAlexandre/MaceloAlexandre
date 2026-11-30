@@ -13,10 +13,6 @@
 - Graduando em Ciência da Computação
 - Engenheiro de Software
 
-## 🌱 Estou aprendendo
-
-Atualmente estou focado em expandir meus conhecimentos em desenvolvimento back-end com Spring Boot e Django, front-end com React e Vue, deploy em VPS com Easypanel e Docker, além de automação e infraestrutura com Linux e Shell Script.
-
 ## 💼 Skills
 
 | | | | | | | |
