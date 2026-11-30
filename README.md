@@ -9,8 +9,9 @@
 </h1>
 
 ## 🙋‍♂️ Sobre
-- Idade: 25 
+- Idade: 28 
 - Graduando em Ciência da Computação
+- Engenheiro de Software
 
 ## 🌱 Estou aprendendo
 
