@@ -59,6 +59,25 @@ Atualmente estou focado em expandir meus conhecimentos em desenvolvimento back-e
 ![](https://img.shields.io/badge/AI_Dev-Claude_Code-informational?style=flat&logo=anthropic&logoColor=white&color=CC785C)
 ![](https://img.shields.io/badge/Version_Control-Git-informational?style=flat&logo=git&logoColor=white&color=F05032)
 
+## 📊 Estatísticas
+
+  <div align="center">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=M
+  aceloAlexandre&show_icons=true&locale=pt-br&hide_border=true&title_color=00bfb
+  f&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117&count_private=true&inclu
+  de_all_commits=true"/>
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/
+  ?username=MaceloAlexandre&layout=compact&locale=pt-br&hide_border=true&title_c
+  olor=00bfbf&text_color=c9d1d9&bg_color=0d1117"/>
+  </div>
+
+  ## 📈 Commits diários
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?u
+  sername=MaceloAlexandre&bg_color=0d1117&color=c9d1d9&line=00bfbf&point=ffffff&
+  area=true&area_color=00bfbf&hide_border=true&custom_title=Contribuições%20dos%
+  20últimos%2031%20dias"/>
+
 ---
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
